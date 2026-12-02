@@ -1,9 +1,8 @@
-
 # Contributing Guidelines
 
-Welcome! Thank you for your interest in contributing creations and submissions to the Ravi's World Galleries.
+Welcome! Thank you for your interest in contributing creations and submissions to the galleries.
 
-The website features three galleries: **Slime Pit of Doom**, **Stomping Grounds** and **Tied Up**. Please follow these guidelines and include the required information when submitting your creation.
+The website features three galleries: **Slime Pit of Doom**, **Stomping Grounds** and **Bound Escape**. Please follow these guidelines and include the required information when submitting your creation.
 
 ## General Information (Required for All Submissions)
 
@@ -14,7 +13,7 @@ Every submission must include:
 3. **Gallery (Required):** Choose ONE of the following galleries:
    - Slime Pit of Doom
    - Stomping Grounds
-   - Tied Up
+   - Bound Escape
 4. **Pull Request:** Your submission as a pull request.
 
 ---
@@ -73,7 +72,7 @@ A gallery dedicated to stomping activities, featuring different participants and
 
 ### 1. Select Your Stomping Ground (Required - Choose One)
 
-*Note: Not all available stomping grounds are listed for specific reasons. If your object or material is not listed, select the closest available match.*
+*Note: If your object or material is not listed, select the closest available match.*
 
 - Bugs
 - Grapes
@@ -125,7 +124,7 @@ What happened when you stepped on or squished the object?
 
 ---
 
-## Gallery 3: Tied Up
+## Gallery 3: Bound Escape
 
 A gallery featuring themed images and videos involving tied-up scenarios.
 
@@ -146,13 +145,13 @@ A gallery featuring themed images and videos involving tied-up scenarios.
 
 - **What did you do with your feet while tied up?** Describe the movements, poses or attempts to get free.
 
-### 3. Escape Status (Required)
+### 3. Escape Status and d20 Result (Required)
 
 - **Did you escape? If so, how?** Explain whether you escaped and describe the method used. Fictional outcomes are welcome.
 
 ### 4. Description (Required)
 
-- **Tell us about your creation:** Provide a summary or story explaining the scenario.
+- **Tell us about your creation:** Provide a summary or story explaining the scenario you and your DM made.
 
 ---
 
