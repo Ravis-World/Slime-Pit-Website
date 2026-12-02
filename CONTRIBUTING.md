@@ -201,4 +201,4 @@ Please check that:
 - [ ] Your additional notes are included.
 - [ ] You pushed the pull request.
 
-Thank you for contributing to the Ravi's World Galleries!
+Thank you for contributing to the galleries!
