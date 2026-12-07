@@ -436,6 +436,75 @@ h3 {
     font-weight: 800;
 }
 
+.escape-puzzle {
+    margin-top: 14px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+}
+
+.escape-puzzle summary {
+    padding: 12px 0 6px;
+    color: var(--slime);
+    cursor: pointer;
+    font-weight: 900;
+}
+
+.puzzle-clue {
+    margin: 8px 0;
+    color: var(--text);
+}
+
+.puzzle-form fieldset {
+    display: grid;
+    gap: 7px;
+    margin: 0 0 12px;
+    padding: 10px 12px 12px;
+    border: 1px solid var(--border);
+}
+
+.puzzle-form legend {
+    padding: 0 6px;
+    color: var(--text);
+    font-weight: 800;
+}
+
+.puzzle-form label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.puzzle-button {
+    min-height: 40px;
+    padding: 0 14px;
+    border: 1px solid var(--slime);
+    background: var(--slime);
+    color: #0b0d0c;
+    cursor: pointer;
+    font-weight: 900;
+}
+
+.puzzle-button:disabled {
+    border-color: var(--slime-dark);
+    background: var(--slime-dark);
+    cursor: default;
+}
+
+.puzzle-result {
+    min-height: 24px;
+    margin: 10px 0 0;
+    font-weight: 800;
+}
+
+.puzzle-success {
+    color: var(--slime);
+}
+
+.puzzle-failure {
+    color: #ffbcbc;
+}
+
 .image-lightbox {
     position: fixed;
     inset: 0;

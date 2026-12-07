@@ -22,7 +22,7 @@ Every submission must include:
 
 A gallery featuring participants exploring different pits filled with sticky, gooey and messy materials.
 
-### 1. Select Your Pit (Required - Choose One)
+### Select Your Pit (Required - Choose One)
 
 *Note: If your material is not listed, select the closest available match.*
 
@@ -46,31 +46,13 @@ A gallery featuring participants exploring different pits filled with sticky, go
 - Chameleon Goo
 - Glowing Goo
 
-### 2. Activity (Required)
-
-- **What did you do in the pit?** Describe how you entered, moved through or interacted with the material.
-
-### 3. Texture and Sensation (Required - Select All That Apply)
-
-- [ ] Stretchy
-- [ ] Squishy
-- [ ] Gooey
-- [ ] Thick
-- [ ] Sticky
-- [ ] Runny
-- [ ] Other (Please specify):
-
-### 4. Description (Required)
-
-- **Tell us about your creation:** Provide a summary or story describing your experience in the Slime Pit of Doom.
-
 ---
 
 ## Gallery 2: Stomping Grounds
 
 A gallery dedicated to stomping activities, featuring different participants and a variety of objects and materials.
 
-### 1. Select Your Stomping Ground (Required - Choose One)
+### Select Your Stomping Ground (Required - Choose One)
 
 *Note: If your object or material is not listed, select the closest available match.*
 
@@ -89,39 +71,6 @@ A gallery dedicated to stomping activities, featuring different participants and
 - Water Balloons
 - Marshmallows
 - Toy Slime
-
-### 2. Texture and Sensation (Required - Select All That Apply)
-
-- [ ] Squishy
-- [ ] Soggy
-- [ ] Sticky
-- [ ] Gooey
-- [ ] Slippery
-- [ ] Crunchy
-- [ ] Soft
-- [ ] Thick
-- [ ] Cold
-- [ ] Warm
-- [ ] Other (Please specify):
-
-### 3. Physical Reaction (Required - Select All That Apply)
-
-What happened when you stepped on or squished the object?
-
-- [ ] Became flatter
-- [ ] Spread outward
-- [ ] Got mixed together
-- [ ] Became more liquid
-- [ ] Became thicker
-- [ ] Broke apart
-- [ ] Changed colour
-- [ ] Nothing noticeable
-- [ ] Other (Please specify):
-
-### 4. Description (Required)
-
-- **Tell us about your creation:** Describe the stomping activity, the objects involved and the results.
-
 ---
 
 ## Gallery 3: Bound Escape
@@ -141,17 +90,13 @@ A gallery featuring themed images and videos involving tied-up scenarios.
 
 *For real-world submissions, use safe costume props and avoid restricting circulation, or anything dangerous.*
 
-### 2. Actions (Required)
+### 2. Puzzle (Required)
 
-- **What did you do with your feet while tied up?** Describe the movements, poses or attempts to get free.
+- **What was the puzzle?** Describe the puzzle and 4 possible answers.
 
 ### 3. Escape Status and d20 Result (Required)
 
-- **Did you escape? If so, how?** Explain whether you escaped and describe the method used. Fictional outcomes are welcome.
-
-### 4. Description (Required)
-
-- **Tell us about your creation:** Provide a summary or story explaining the scenario you and your GM made.
+- **Did you escape? If so, how?** Explain whether you escaped and describe the answer chosen. Fictional outcomes are welcome.
 
 ---
 
@@ -164,7 +109,7 @@ Once you have completed your chosen gallery section, include your media and any 
 - [ ] Image
 - [ ] Video
 
-### 2. Additional Notes (Required)
+### 2. Additional Notes
 
 Include any extra information about your submission that has not already been covered.
 
@@ -179,16 +124,12 @@ Complete the general information, the section for your chosen gallery, and the m
 
 ### Gallery Details
 - Selection (Pit / Stomping Ground / Restraint):
-- Activity / Actions:
-- Texture / Sensation:
-- Physical Reaction:
-- Description:
+- GM Puzzle (if applicable):
 - Escape Status (if applicable):
 
 ### Media and Notes
 - Media Type: [Image / Video]
 - Additional Notes:
-- Media Attachment or Link:
 
 ## Before Submitting
 
