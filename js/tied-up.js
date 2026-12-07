@@ -66,16 +66,23 @@ const galleryItems = [
         image: "images/tied/spider09.jpg"
     },
     {
-        id: 10,
+        id: 17,
         type: 'image',
-        user: "BootsInThePit",
+        user: "MascotPaws",
         pit: "Rope Wrap",
         image: "images/tied/rope8.jpg"
     },
     {
-        id: 11,
+        id: 46,
         type: 'image',
-        user: "SneakerSlime",
+        user: "BootsInThePit",
+        pit: "Duct Tape",
+        image: "images/tied/ducttape1.jpg"
+    },
+    {
+        id: 62,
+        type: 'image',
+        user: "MascotPaws",
         pit: "Alien Wrap",
         image: "images/tied/alien8.jpg"
     }

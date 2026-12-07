@@ -151,7 +151,7 @@ A gallery featuring themed images and videos involving tied-up scenarios.
 
 ### 4. Description (Required)
 
-- **Tell us about your creation:** Provide a summary or story explaining the scenario you and your DM made.
+- **Tell us about your creation:** Provide a summary or story explaining the scenario you and your GM made.
 
 ---
 

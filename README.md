@@ -12,7 +12,7 @@ A collection of participants exploring different slime pits, each featuring its 
 A gallery dedicated to stomping activities, featuring different participants and a variety of objects and materials.
 
 ### Bound Escape
-A gallery featuring themed images and videos involving tied-up scenarios that are guided by a dungeon master.
+A gallery featuring themed images and videos involving tied-up scenarios that are guided by a host or GM.
 
 ## Participant Bios
 

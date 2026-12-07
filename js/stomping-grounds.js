@@ -108,6 +108,13 @@ const galleryItems = [
         image: "images/stomping/chips8.jpg"
     },
     {
+        id: 81,
+        type: 'image',
+        user: "GooGiant",
+        pit: "Chips",
+        image: "videos/stomping/chips9.mp4"
+    },
+    {
         id: 90,
         type: 'image',
         user: "TheGooGiant",
